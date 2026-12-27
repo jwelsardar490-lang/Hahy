@@ -1,0 +1,3 @@
+Upload all files to repository root. Static publish directory: .
+Bookmark: javascript:(()=>{let s=document.createElement("script");s.src="https://YOUR-SITE.onrender.com/gate.js?t="+Date.now();document.body.appendChild(s)})();
+Local access key: RA-10E787-6B6E77 (session only; not secure). Original engine license-server logic remains and may require separate authorization. Branding and contact button patched. No browser or trading test performed. Use demo only.
